@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurantes MX | Miguel Granillo</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+
+<body>
+
+    <main class="container project-detail">
+
+        <!-- Navegación -->
+        <nav>
+            <a href="../index.html" class="back-link">← Volver al inicio</a>
+        </nav>
+
+        <!-- Header -->
+        <header>
+            <h1>Restaurantes MX</h1>
+            <p class="subtitle">Aplicación Android Nativa · Java · SQLite</p>
+        </header>
+
+        <!-- 🎥 Demo primero -->
+        <section class="project-media">
+
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/7LkrYrWb-XM" title="Restaurantes MX - Demo" loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="game-hint">
+                Demo grabada en dispositivo real mostrando navegación, CRUD y modo oscuro.
+            </p>
+
+        </section>
+
+        <!-- Contenido del proyecto -->
+        <section class="project-content">
+
+            <!-- Contexto / Problema -->
+            <div class="description">
+                <h2>El Desafío</h2>
+                <p>
+                    Desarrollar una aplicación Android nativa para la gestión de restaurantes
+                    y menús, implementando persistencia local y flujos claros de navegación
+                    sin depender de un backend externo.
+                </p>
+                <p>
+                    El objetivo fue simular una aplicación administrativa real,
+                    priorizando organización del código, mantenibilidad y coherencia visual.
+                </p>
+            </div>
+
+            <!-- Qué hace la app -->
+            <div class="description">
+                <h2>Funcionalidades Clave</h2>
+                <ul>
+                    <li>Sistema CRUD completo para restaurantes y platillos</li>
+                    <li>Persistencia local con SQLite</li>
+                    <li>Búsqueda y filtrado en tiempo real</li>
+                    <li>Organización de menús por categorías con TabLayout</li>
+                    <li>Validación de formularios</li>
+                    <li>Soporte para Modo Oscuro</li>
+                </ul>
+            </div>
+
+            <!-- Decisiones técnicas -->
+            <div class="description">
+                <h2>Decisiones Técnicas</h2>
+                <p>
+                    Se utilizó SQLite mediante SQLiteOpenHelper para comprender el manejo
+                    manual de persistencia sin abstracciones externas como Room.
+                    La navegación se estructuró con Activities independientes,
+                    manteniendo claridad en los flujos y bajo acoplamiento.
+                </p>
+                <p>
+                    La lógica de acceso a datos se encapsuló para evitar que la UI
+                    interactuara directamente con la base de datos, manteniendo
+                    separación básica de responsabilidades.
+                </p>
+            </div>
+
+            <!-- Stack -->
+            <div class="specs">
+                <h3>Stack Técnico</h3>
+                <ul>
+                    <li>Java</li>
+                    <li>Android SDK</li>
+                    <li>XML Layouts (Views tradicionales)</li>
+                    <li>Activities e Intents</li>
+                    <li>SQLite / SQLiteOpenHelper</li>
+                    <li>TabLayout</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <a href="https://github.com/mgranilloi/restaurantes-mx-android" class="btn-primary" target="_blank" rel="noopener">
+                Ver repositorio en GitHub
+            </a>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>

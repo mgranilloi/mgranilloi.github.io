@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Forms | Miguel Granillo</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+
+<body>
+
+    <main class="container project-detail">
+
+        <!-- Navegación -->
+        <nav>
+            <a href="../index.html" class="back-link">← Volver al inicio</a>
+        </nav>
+
+        <!-- Header del proyecto -->
+        <header>
+            <h1>Little Forms</h1>
+            <p class="subtitle">Videojuego 2D · Unity Engine</p>
+        </header>
+
+        <!-- Juego -->
+        <section class="project-media">
+
+            <div class="game-instructions">
+                <strong>Objetivo:</strong>
+                Haz clic en las figuras antes de que toquen el suelo para sumar puntos.
+            </div>
+
+            <div class="game-wrapper">
+                <iframe
+                    src="https://play.unity.com/api/v1/games/game/6efffbd7-8dc3-4a0f-8a09-c175df867d84/build/latest/frame"
+                    class="unity-game-frame" title="Little Forms - Juego en Unity" loading="lazy" allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="game-hint">
+                Si el juego no carga correctamente, intenta recargar la página.
+            </p>
+
+        </section>
+
+        <!-- Descripción del proyecto -->
+        <section class="project-content">
+
+            <div class="description">
+                <h2>El Desafío</h2>
+                <p>
+                    Desarrollar un videojuego 2D funcional en Unity como un MVP completo,
+                    enfocándose en una estructura clara de código, separación básica de
+                    responsabilidades y control del flujo del juego.
+                </p>
+                <p>
+                    El proyecto incluye menú inicial, gameplay con físicas,
+                    sistema de puntuación, temporizador y estado de Game Over.
+                </p>
+            </div>
+
+            <div class="description">
+                <h2>Qué implementé</h2>
+                <ul>
+                    <li>Sistema de estados del juego (Menú, Gameplay, Game Over)</li>
+                    <li>Gestión centralizada del ciclo de vida mediante GameManager</li>
+                    <li>Separación entre lógica de juego y UI (UIManager)</li>
+                    <li>Instanciación controlada de objetos usando corrutinas</li>
+                    <li>Interacción por clic con objetos usando físicas 2D</li>
+                    <li>Feedback visual mediante sistema de partículas</li>
+                </ul>
+            </div>
+
+            <div class="specs">
+                <h3>Stack Técnico</h3>
+                <ul>
+                    <li>Unity Engine (2D)</li>
+                    <li>C# (MonoBehaviour scripts)</li>
+                    <li>Unity UI (Canvas, Buttons, TextMeshPro)</li>
+                    <li>Rigidbody2D y sistema de físicas</li>
+                    <li>Corrutinas para control de tiempo y spawning</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Footer del proyecto -->
+        <footer>
+            <a href="https://github.com/mgranilloi/little-forms-unity" class="btn-primary" target="_blank" rel="noopener">
+                Ver repositorio en GitHub
+            </a>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
